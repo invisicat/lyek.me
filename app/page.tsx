@@ -31,7 +31,8 @@ export default async function Home() {
         <p className="mt-3 text-[var(--text-secondary)]">
           {content["home.subtitle"]}
         </p>
-        <PreviousRoles text={content["home.experience"]} />
+        <PreviousRoles text={content["home.currentRole"]} />
+        <PreviousRoles text={content["home.experience"]} className="mt-1.5" />
       </section>
 
       <section aria-labelledby="current-heading">

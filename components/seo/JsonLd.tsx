@@ -7,7 +7,12 @@ export default function JsonLd({ baseUrl }: { baseUrl: string }) {
       "@type": "Person",
       "@id": personId,
       name: "Andy Lyek",
-      jobTitle: "Software Engineer",
+      jobTitle: "Systems Engineer",
+      worksFor: {
+        "@type": "Organization",
+        name: "Escha Labs",
+        url: "https://www.eschalabs.com/",
+      },
       email: "andy@lyek.me",
       url: baseUrl,
       alumniOf: {

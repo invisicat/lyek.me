@@ -28,6 +28,7 @@ export const SITE_CONTENT_DEFAULTS: Record<string, string> = {
   "home.heroTitle": "Andy Lyek",
   "home.subtitle": "I also like cooking, videography, and gaming.",
   "home.intro1": "I study Electrical Engineering and CS at Stanford, building software and hardware.",
+  "home.currentRole": "Currently: Escha Labs (Systems Engineer).",
   "home.experience": "Previously: Photon (MTS), polylabs.ai (SWE), CraftiGames (SWE).",
   "home.intro2":
     "I'm working on local video processing for small production crews and building a custom dashcam, from the PCB to the firmware.",

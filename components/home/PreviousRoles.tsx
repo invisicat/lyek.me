@@ -2,6 +2,10 @@ import { Fragment } from "react";
 import Image from "next/image";
 
 const companies: Record<string, { href: string; icon: string; iconClassName?: string }> = {
+  "escha labs": {
+    href: "https://www.eschalabs.com/",
+    icon: "/company-icons/eschalabs.png",
+  },
   photon: {
     href: "https://photon.codes/",
     icon: "/company-icons/photon.png",
@@ -17,14 +21,20 @@ const companies: Record<string, { href: string; icon: string; iconClassName?: st
   },
 };
 
-export default function PreviousRoles({ text }: { text: string }) {
+export default function PreviousRoles({
+  text,
+  className = "mt-5",
+}: {
+  text: string;
+  className?: string;
+}) {
   const mentions = Array.from(
-    text.matchAll(/\b(Photon|polylabs\.ai|CraftiGames)\b(\s*\([^)]*\))?/gi),
+    text.matchAll(/\b(Escha Labs|Photon|polylabs\.ai|CraftiGames)\b(\s*\([^)]*\))?/gi),
   );
   let end = 0;
 
   return (
-    <p className="mt-5 text-xs leading-relaxed text-[var(--text-tertiary)]">
+    <p className={`${className} text-xs leading-relaxed text-[var(--text-tertiary)]`}>
       {mentions.map((mention) => {
         const [fullMatch, name, role] = mention;
         const before = text.slice(end, mention.index);

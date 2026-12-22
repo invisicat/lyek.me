@@ -4,6 +4,7 @@ const HOME_FIELDS = [
   { key: "home.heroTitle", label: "Greeting", rows: 2 },
   { key: "home.intro1", label: "Introduction", rows: 3 },
   { key: "home.subtitle", label: "Interests", rows: 2 },
+  { key: "home.currentRole", label: "Current Role", rows: 2 },
   { key: "home.experience", label: "Previous Roles", rows: 3 },
   { key: "home.wipHeading", label: "Current Update Heading", rows: 2 },
   { key: "home.intro2", label: "Current Update", rows: 3 },
